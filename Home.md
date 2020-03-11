@@ -1,1 +1,1 @@
-Welcome to the aztest02 wiki!
+Welcome to the aztest02 wiki! Updated!
